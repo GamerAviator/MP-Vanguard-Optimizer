@@ -1,4 +1,4 @@
-Gamer Aviator’s Vanguard Capture 1.0.4
+Gamer Aviator’s Vanguard Capture 1.0.11
 
 EXTRACT → CLICK PLAY → IMPORT
 1. Open Mighty Party in the Chrome profile for the player you want.
@@ -38,5 +38,7 @@ Captures contain matched Vanguard levels, supported resource balances and
 account matching information. Data is processed locally and saved as a VCEF
 file. Nothing is uploaded to a server. The extension does not select Play,
 simulate clicks, take screen images or make game upgrade decisions.
-1.0.4 removes the experimental automatic Play feature. Automatic capture,
+1.0.11 removes the experimental automatic Play feature. Automatic capture,
 VCEF downloads, profile matching and optimizer review remain available.
+
+1.0.11 adds confirmed IDs: Gorrosh 53, Thornhide Warden 54, Hexfire Warlock 55.

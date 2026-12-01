@@ -1,0 +1,3 @@
+function forward(event){if(event.source!==window||event.origin!==location.origin||event.data?.source!=='mp-vanguard-capture-v1')return;try{const capture=VanguardExtract.scan(event.data.data,String(event.data.endpoint||'').slice(0,150));chrome.runtime.sendMessage({type:'capture',capture:{...capture,documentStartedAt:performance.timeOrigin}}).catch(()=>{})}catch(e){if(/invalidated/i.test(e.message))window.removeEventListener('message',forward)}}window.addEventListener('message',forward);
+
+chrome.runtime.onMessage.addListener((message,sender,reply)=>{if(sender.id===chrome.runtime.id&&message.type==='read-unit-cache'){window.postMessage({source:'mp-vanguard-cache-command-v1',action:'read'},location.origin);reply({requested:true})}});
